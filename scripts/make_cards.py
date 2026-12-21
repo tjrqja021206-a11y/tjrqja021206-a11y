@@ -11,7 +11,8 @@ OUT.mkdir(exist_ok=True)
 
 SANS = ("-apple-system, BlinkMacSystemFont, 'Pretendard Variable', Pretendard, "
         "'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif")
-MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+MONO = ("ui-monospace, SFMono-Regular, Menlo, Consolas, 'Apple SD Gothic Neo', "
+        "'Noto Sans KR', 'Malgun Gothic', monospace")
 
 # ---------------------------------------------------------------- 색상 테마
 THEMES = {
@@ -269,7 +270,7 @@ def award(c):
          f'stroke="{c["border"]}"/>',
          f'<rect x="24" y="26" width="64" height="64" rx="16" fill="{c["warn_soft"]}"/>',
          t(56, 70, "🏆", 30, c["text"], anchor="middle"),
-         t(108, 42, "2026.11.28 · 학술대회 수상", 11.5, c["warn"], 700, MONO, ls=1),
+         t(108, 42, "2026.11.28 · AWARD", 11.5, c["warn"], 700, MONO, ls=1),
          t(108, 70, "(사)한국정보기술전략혁신학회 제13회 동계학술대회 우수상", 19, c["text"], 800),
          t(108, 95, "「AI 영상 분석과 IoT 센서를 연계한 산업안전 모니터링 시스템의 설계 및 구현」 · 공동저자",
            13, c["sub"], 500)]
@@ -284,7 +285,7 @@ save("btn-awards", button("Awards", "awards"))
 save("btn-repo", button("GitHub 저장소", "repo"))
 
 save("project-safety", project(
-    "01", "AI VISION · IOT · 졸업작품", "산업안전 모니터링 시스템", ["조장", "학회 우수상"],
+    "01", "AI VISION · IOT · GRADUATION PROJECT", "산업안전 모니터링 시스템", ["조장", "학회 우수상"],
     ["CCTV 영상 AI와 스마트 안전모 센서로 작업자의 위험을 실시간 감지합니다.",
      "안전모 미착용 · 쓰러짐 · 미등록 출입자를 잡아 관제 화면과 작업자 앱에 알립니다."],
     ["YOLO11", "YOLO-Pose", "InsightFace", "FastAPI", "Android", "Pico W"],
