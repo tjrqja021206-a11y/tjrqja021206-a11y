@@ -5,7 +5,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&pause=1200&color=2C5364&center=true&vCenter=true&width=620&lines=%EC%98%81%EC%83%81+AI%EB%A5%BC+%EC%8B%A4%EC%A0%9C+%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C+%EB%A7%8C%EB%93%9C%EB%8A%94+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90;YOLO+%C2%B7+Pose+%C2%B7+Face+Recognition;FastAPI+%C2%B7+Django+%C2%B7+Celery+%C2%B7+Docker" alt="Typing SVG" /></a>
 
-<img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Ftjrqja021206-a11y&count_bg=%232C5364&title_bg=%23555555&title=visitors&edge_flat=false"/>
+<img src="https://komarev.com/ghpvc/?username=tjrqja021206-a11y&label=Profile%20views&color=2c5364&style=flat"/>
 
 </div>
 
@@ -79,7 +79,7 @@ class KimSeokbeom:
 ### 🦺 산업안전 모니터링 시스템 (SafetyOS · ConSAFE) — 졸업작품 · 조장
 > **AI 영상 분석 + IoT 센서**로 작업자의 위험을 실시간으로 감지하는 산업안전 플랫폼 &nbsp;·&nbsp; 2026.01 ~ 2026.06
 
-| | |
+| 구분 | 내용 |
 |---|---|
 | **AI (직접 구현)** | YOLO 안전모 탐지 모델 학습 · YOLO-Pose 기반 쓰러짐/넘어짐 판별 · InsightFace 실시간 얼굴 식별 & 등록 |
 | **Backend** | FastAPI 2-서버 구조(실시간 8000 / 메인 8080) · 비동기 워커 · 4×GPU 추론 분산 · MJPEG 스트리밍 |
