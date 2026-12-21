@@ -4,7 +4,7 @@
 
 영상 AI 모델을 **FastAPI · Django · Celery**로 실시간 서비스까지 만드는 Backend · AI 개발자
 
-`Python` `Java` `C` · `FastAPI` `Django` `PyTorch` `YOLO`
+`Python` `Java` `C` · `FastAPI` `Django` · `HTML` `CSS` `JavaScript` · `PyTorch` `YOLO`
 
 <sub>협성대학교 컴퓨터공학과 · 2027.02 졸업 예정 &nbsp;|&nbsp; KH정보교육원 AI 부트캠프</sub>
 
@@ -47,7 +47,7 @@
 
 ## Tech Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/m-stack2-dark.svg"/><img src="assets/m-stack2-light.svg" width="100%" alt="Language: Python, Java, C / AI · Vision: PyTorch, YOLO11, YOLO-Pose, InsightFace, OpenCV, scikit-learn / Backend: Python, Java, FastAPI, Django, DRF, Celery, WebSocket / Data · Infra: PostgreSQL, Redis, Docker Compose, Linux, Multi-GPU, pytest / App · IoT: Android, CameraX, Raspberry Pi Pico W, BLE, C, Git"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/m-stack3-dark.svg"/><img src="assets/m-stack3-light.svg" width="100%" alt="Language: Python, Java, C / Frontend: HTML, CSS, JavaScript, Chart.js / AI · Vision: PyTorch, YOLO11, YOLO-Pose, InsightFace, OpenCV, scikit-learn / Backend: Python, Java, FastAPI, Django, DRF, Celery, WebSocket / Data · Infra: PostgreSQL, Redis, Docker Compose, Linux, Multi-GPU, pytest / App · IoT: Android, CameraX, Raspberry Pi Pico W, BLE, C, Git"/></picture>
 
 <br/>
 
