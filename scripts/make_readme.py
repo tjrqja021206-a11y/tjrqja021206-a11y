@@ -19,14 +19,14 @@ def pic(name, alt, width="100%", href=None):
 
 
 ROWS = [
+    ("🦺", "산업안전 모니터링 시스템", "safety", "mAP50 0.841 · 🏆 우수상",
+     "YOLO11 안전모 탐지 학습 · YOLO-Pose 쓰러짐 판별 · InsightFace 얼굴 식별 · FastAPI 2-서버 · GPU 4장 분산",
+     "쓰러짐 오탐(고개 숙임) → 자세 판정 보정 · 영상 지연 → <code>TCP_NODELAY</code>"),
     ("🥬", "조각김치 이물 검출 서비스", "kimchi", "갈변 검출 4/48 → 45/48 · 팀",
      "평균 모델 × 네 방향 뒤집기 → WBF로 합친 조합 검출기 <code>ens_v8</code> · 운영 DB 구현과 PostgreSQL 전환 · "
      "Lakehouse · Data Mart 관리자 대시보드 · 라벨링 도구 Zoom/Pan/Undo",
      "작은 갈변 반점을 거의 못 찾음 → 갈변 전담 모델 결합 · 추론 중 DB 잠금 · 이벤트 루프 막힘 → 서빙 흐름 수정 · "
      "날짜 필터 느림 → DB 범위 조건"),
-    ("🦺", "산업안전 모니터링 시스템", "safety", "mAP50 0.841 · 🏆 우수상",
-     "YOLO11 안전모 탐지 학습 · YOLO-Pose 쓰러짐 판별 · InsightFace 얼굴 식별 · FastAPI 2-서버 · GPU 4장 분산",
-     "쓰러짐 오탐(고개 숙임) → 자세 판정 보정 · 영상 지연 → <code>TCP_NODELAY</code>"),
     ("🎬", "Vision Action Platform", "action", "정확도 88.2% · 테스트 27개",
      "Django · DRF API → Celery · Redis 대기열 → FastAPI 추론 → PostgreSQL · 관리자 대시보드",
      "저FPS 웹캠 오답 → 학습 FPS로 시간 보간 · 회전 영상 → 카메라별 회전 + 미리보기"),
@@ -48,15 +48,18 @@ table.append('</table>')
 
 md = f"""<!-- GitHub Profile README · 이미지: scripts/make_cards.py · 이 파일: scripts/make_readme.py -->
 
-{pic("hero", "김석범 Kim Seokbeom — Backend · AI Service Developer. 영상 AI 모델을 FastAPI · Django · Celery로 실시간 서비스까지")}
+### 안녕하세요, 김석범입니다 👋
+
+영상 AI 모델을 **FastAPI · Django · Celery**로 실시간 서비스까지 만드는 Backend · AI 개발자입니다.<br/>
+협성대학교 컴퓨터공학과 (2027.02 졸업 예정) · KH정보교육원 AI 부트캠프
 
 <br/>
 
 ## 👷 Featured Projects
 
-{pic("card-kimchi", "대표 프로젝트: 조각김치 이물 검출 AI 서빙 시스템 (팀) · 조합 검출기 ens_v8로 갈변 사진 검출 4/48 → 45/48 · REST API 28개 · DB 11테이블 · 컨테이너 7개", "100%", LINK["kimchi"])}
+{pic("feature-safety", "대표 프로젝트: 산업안전 모니터링 시스템 (졸업작품 · 조장) · 안전모 탐지 mAP50 84.1% · 학술대회 우수상", "100%", LINK["safety"])}
 
-{pic("card-safety", "산업안전 모니터링 시스템 · 조장 · 안전모 탐지 mAP50 84.1%", "49%", LINK["safety"])} {pic("card-action", "Vision Action Platform · 백엔드 · 처음 보는 사람 정확도 88.2%", "49%", LINK["action"])}
+{pic("card-kimchi", "조각김치 이물 검출 서비스 (팀) · 조합 검출기 ens_v8로 갈변 사진 검출 4/48 → 45/48", "49%", LINK["kimchi"])} {pic("card-action", "Vision Action Platform · 백엔드 · 처음 보는 사람 정확도 88.2%", "49%", LINK["action"])}
 {pic("card-bean", "콩잎 병해 분류 서비스 · Test 정확도 96.9%", "49%", LINK["bean"])} {pic("card-pose", "포즈 기반 동작 분류 · 사람 교차검증 정확도 90.6%", "49%", LINK["pose"])}
 
 <sub>카드를 누르면 저장소로 이동합니다 · 🔥 그 밖에: SEMI 해커톤 <b>FIRE-EVAC AI</b> (YOLO 화재 감지 + Dijkstra 대피 경로를 WebSocket으로 실시간 안내)</sub>
