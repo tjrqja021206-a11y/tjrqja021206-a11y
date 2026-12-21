@@ -193,7 +193,7 @@ def timeline(c):
     items = [
         ("2021.03", "협성대 컴퓨터공학과", "입학 · 과대표 3년"),
         ("2026.01", "졸업작품 시작", "산업안전 시스템 · 조장"),
-        ("2026.07", "KH AI 부트캠프", "동작 인식 · 모델 서빙"),
+        ("2026.07", "KH AI 부트캠프", "이물 검출 · 동작 인식"),
         ("2026.11", "학술대회 우수상", "한국정보기술전략혁신학회"),
         ("2027.02", "졸업 예정", "Backend · AI 개발자로"),
     ]
@@ -219,8 +219,55 @@ def timeline(c):
     return doc(W, H, "".join(b))
 
 
+# ---------------------------------------------------------------- 대표 프로젝트: 가로 카드
+def wide(c):
+    W, H = 860, 264
+    a, z = "#e03131", "#9b1c1c"
+    stripes = "".join(f'<path d="M{-60+i*26} {H} l90 -{H} h10 l-90 {H} z" fill="#ffffff" '
+                      f'opacity="0.08"/>' for i in range(12))
+    b = [f'<defs><linearGradient id="gw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{a}"/>'
+         f'<stop offset="1" stop-color="{z}"/></linearGradient>'
+         f'<clipPath id="kw"><rect x="0" y="0" width="{W}" height="{H}" rx="14"/></clipPath>'
+         f'<clipPath id="kb"><rect x="0" y="0" width="250" height="{H}"/></clipPath></defs>',
+         f'<g clip-path="url(#kw)"><rect width="{W}" height="{H}" fill="{c["card"]}"/>'
+         f'<rect width="250" height="{H}" fill="url(#gw)"/>'
+         f'<g clip-path="url(#kb)">{stripes}</g></g>',
+         f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="14" fill="none" stroke="{c["border"]}"/>']
+    # 왼쪽 띠: 대표 지표
+    b.append(f'<rect x="24" y="24" width="96" height="24" rx="12" fill="#ffffff" opacity="0.22"/>')
+    b.append(t(72, 40, "★ 대표 프로젝트", 11.5, "#ffffff", 800, anchor="middle"))
+    b.append(t(24, 92, "🥬", 32, "#ffffff"))
+    b.append(t(24, 150, "4 → 45", 40, "#ffffff", 800))
+    b.append(t(24, 172, "갈변 사진 검출 수 (총 48장)", 12, "#ffffff", 700, opacity=0.95))
+    b.append(t(24, 192, "조합 검출기 ens_v8 · 직접 구현", 11, "#ffffff", 500, opacity=0.85))
+    b.append(f'<line x1="24" y1="212" x2="226" y2="212" stroke="#ffffff" opacity="0.3"/>')
+    b.append(t(24, 236, "Val mAP50-95 0.866", 13, "#ffffff", 800))
+    # 오른쪽 내용
+    x = 280
+    b.append(t(x, 46, "TEAM PROJECT · AI CAMPUS 3조", 10.5, c["navy"], 700, MONO, ls=1.2))
+    b.append(t(x, 78, "조각김치 이물 검출 AI 서빙 시스템", 23, c["text"], 800))
+    role = "AI 모델 개선 · 운영 DB · 대시보드"
+    b.append(f'<rect x="{x}" y="92" width="{tw(role, 11.5, True)+20:.1f}" height="22" rx="11" '
+             f'fill="{c["yellow_soft"]}"/>')
+    b.append(t(x + 10, 107, role, 11.5, c["yellow"] if c is THEMES["dark"] else "#b45309", 700))
+    for i, ln in enumerate(["제조 라인 배추 사진에서 YOLO로 이물을 찾아 OK · NG · 판정보류를 내리고,",
+                            "교대별 품질 대시보드와 인수인계 보고서까지 이어지는 End-to-End 서비스"]):
+        b.append(t(x, 142 + i * 21, ln, 13.5, c["sub"], 500))
+    # 숫자 3개
+    stats = [("28", "REST API"), ("11", "DB 테이블"), ("7", "컨테이너")]
+    for i, (v, k) in enumerate(stats):
+        sx = x + i * 112
+        b.append(t(sx, 210, v, 24, c["text"], 800))
+        b.append(t(sx + tw(v, 24, True) + 6, 210, k, 11.5, c["sub"], 600))
+    b.append(f'<line x1="{x}" y1="224" x2="{W-24}" y2="224" stroke="{c["line"]}"/>')
+    b.append(tags(x, 232, ["YOLO11", "WBF", "Django · DRF", "Celery", "PostgreSQL", "Lakehouse",
+                           "Grafana"], c["chip"], c["chip_text"], maxx=W - 20))
+    return doc(W, H, "".join(b))
+
+
 # ---------------------------------------------------------------- 생성
 save("hero", header)
+save("card-kimchi", wide)
 save("card-safety", card(
     "safety", "🦺", "GRADUATION PROJECT · AIoT", "산업안전 모니터링 시스템", "조장 · AI 파트",
     ["CCTV 영상 AI + 스마트 안전모 센서로", "안전모 미착용 · 쓰러짐 · 미등록 출입을 실시간 감지"],

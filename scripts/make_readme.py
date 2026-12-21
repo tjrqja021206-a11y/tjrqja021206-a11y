@@ -4,6 +4,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GH = "https://github.com/tjrqja021206-a11y"
 LINK = {
+    "kimchi": "https://github.com/ariuck/group_3",
     "safety": "https://github.com/Geontaek-O/IndustrialSafetySystem",
     "action": f"{GH}/ai_dash",
     "bean": f"{GH}/bean-leaf-resnet18-fastapi",
@@ -18,6 +19,11 @@ def pic(name, alt, width="100%", href=None):
 
 
 ROWS = [
+    ("🥬", "조각김치 이물 검출 서비스", "kimchi", "갈변 검출 4/48 → 45/48 · 팀",
+     "평균 모델 × 네 방향 뒤집기 → WBF로 합친 조합 검출기 <code>ens_v8</code> · 운영 DB 구현과 PostgreSQL 전환 · "
+     "Lakehouse · Data Mart 관리자 대시보드 · 라벨링 도구 Zoom/Pan/Undo",
+     "작은 갈변 반점을 거의 못 찾음 → 갈변 전담 모델 결합 · 추론 중 DB 잠금 · 이벤트 루프 막힘 → 서빙 흐름 수정 · "
+     "날짜 필터 느림 → DB 범위 조건"),
     ("🦺", "산업안전 모니터링 시스템", "safety", "mAP50 0.841 · 🏆 우수상",
      "YOLO11 안전모 탐지 학습 · YOLO-Pose 쓰러짐 판별 · InsightFace 얼굴 식별 · FastAPI 2-서버 · GPU 4장 분산",
      "쓰러짐 오탐(고개 숙임) → 자세 판정 보정 · 영상 지연 → <code>TCP_NODELAY</code>"),
@@ -47,6 +53,8 @@ md = f"""<!-- GitHub Profile README · 이미지: scripts/make_cards.py · 이 �
 <br/>
 
 ## 👷 Featured Projects
+
+{pic("card-kimchi", "대표 프로젝트: 조각김치 이물 검출 AI 서빙 시스템 (팀) · 조합 검출기 ens_v8로 갈변 사진 검출 4/48 → 45/48 · REST API 28개 · DB 11테이블 · 컨테이너 7개", "100%", LINK["kimchi"])}
 
 {pic("card-safety", "산업안전 모니터링 시스템 · 조장 · 안전모 탐지 mAP50 84.1%", "49%", LINK["safety"])} {pic("card-action", "Vision Action Platform · 백엔드 · 처음 보는 사람 정확도 88.2%", "49%", LINK["action"])}
 {pic("card-bean", "콩잎 병해 분류 서비스 · Test 정확도 96.9%", "49%", LINK["bean"])} {pic("card-pose", "포즈 기반 동작 분류 · 사람 교차검증 정확도 90.6%", "49%", LINK["pose"])}
