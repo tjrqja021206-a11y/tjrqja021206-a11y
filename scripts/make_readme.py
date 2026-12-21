@@ -59,7 +59,7 @@ md = f"""<!-- GitHub Profile README · 이미지: scripts/make_cards.py · 이 �
 
 {pic("feature-safety", "대표 프로젝트: 산업안전 모니터링 시스템 (졸업작품 · 조장) · 안전모 탐지 mAP50 84.1% · 학술대회 우수상", "100%", LINK["safety"])}
 
-{pic("card-kimchi", "조각김치 이물 검출 서비스 (팀) · 조합 검출기 ens_v8로 갈변 사진 검출 4/48 → 45/48", "49%", LINK["kimchi"])} {pic("card-action", "Vision Action Platform · 백엔드 · 처음 보는 사람 정확도 88.2%", "49%", LINK["action"])}
+{pic("card-foreign", "조각김치 이물 검출 서비스 (팀) · 조합 검출기 ens_v8로 갈변 사진 검출 4/48 → 45/48", "49%", LINK["kimchi"])} {pic("card-action", "Vision Action Platform · 백엔드 · 처음 보는 사람 정확도 88.2%", "49%", LINK["action"])}
 {pic("card-bean", "콩잎 병해 분류 서비스 · Test 정확도 96.9%", "49%", LINK["bean"])} {pic("card-pose", "포즈 기반 동작 분류 · 사람 교차검증 정확도 90.6%", "49%", LINK["pose"])}
 
 <sub>카드를 누르면 저장소로 이동합니다 · 🔥 그 밖에: SEMI 해커톤 <b>FIRE-EVAC AI</b> (YOLO 화재 감지 + Dijkstra 대피 경로를 WebSocket으로 실시간 안내)</sub>

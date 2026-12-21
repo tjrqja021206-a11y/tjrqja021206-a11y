@@ -272,7 +272,7 @@ save("feature-safety", wide(
      "안전모 미착용 · 쓰러짐 · 미등록 출입을 관제 화면과 작업자 앱에 알리는 플랫폼"],
     [("3", "AI 모델"), ("4", "GPU 분산 추론"), ("2", "FastAPI 서버")],
     ["YOLO11", "YOLO-Pose", "InsightFace", "FastAPI", "Android", "Pico W", "BLE"]))
-save("card-kimchi", card(
+save("card-foreign", card(
     "kimchi", "🥬", "TEAM PROJECT · AI SERVING", "조각김치 이물 검출 서비스", "AI 모델 개선 · DB",
     ["YOLO 이물 검출로 OK · NG · 판정보류를 내리고", "교대별 품질 대시보드까지 End-to-End 서비스"],
     ["YOLO11", "WBF", "Django", "Celery", "PostgreSQL"],
