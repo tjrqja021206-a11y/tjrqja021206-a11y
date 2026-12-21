@@ -263,6 +263,38 @@ def wide(colors, emoji, big, big_cap, big_sub, foot, kicker, title, role, desc, 
     return fn
 
 
+# ---------------------------------------------------------------- 팀 프로젝트: 얇은 가로 카드
+def slim(colors, emoji, kicker, title, role, desc, stats, link_text):
+    def fn(c):
+        W, H = 860, 150
+        a, z = colors
+        b = [f'<defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{a}"/>'
+             f'<stop offset="1" stop-color="{z}"/></linearGradient>'
+             f'<clipPath id="ks"><rect x="0" y="0" width="{W}" height="{H}" rx="14"/></clipPath></defs>',
+             f'<g clip-path="url(#ks)"><rect width="{W}" height="{H}" fill="{c["card"]}"/>'
+             f'<rect width="96" height="{H}" fill="url(#gs)"/></g>',
+             f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="14" fill="none" stroke="{c["border"]}"/>',
+             t(48, 86, emoji, 34, "#ffffff", anchor="middle")]
+        x = 122
+        b.append(t(x, 38, kicker, 10.5, c["navy"], 700, MONO, ls=1.2))
+        b.append(t(x, 66, title, 21, c["text"], 800))
+        rx = x + tw(title, 21, True) + 12
+        b.append(f'<rect x="{rx}" y="50" width="{tw(role, 11, True)+20:.1f}" height="22" rx="11" '
+                 f'fill="{c["chip"]}"/>')
+        b.append(t(rx + 10, 65, role, 11, c["chip_text"], 700))
+        for i, ln in enumerate(desc):
+            b.append(t(x, 94 + i * 20, ln, 13, c["sub"], 500))
+        b.append(t(x, 136, link_text, 11.5, c["navy"], 700, MONO))
+        # 오른쪽 숫자
+        for i, (v, k) in enumerate(stats):
+            sx = 560 + i * 96
+            b.append(f'<rect x="{sx}" y="34" width="86" height="82" rx="10" fill="{c["chip"]}"/>')
+            b.append(t(sx + 43, 74, v, 24, c["text"], 800, anchor="middle"))
+            b.append(t(sx + 43, 96, k, 11, c["sub"], 600, anchor="middle"))
+        return doc(W, H, "".join(b))
+    return fn
+
+
 # ---------------------------------------------------------------- 생성
 save("feature-safety", wide(
     ("#f59e0b", "#b45309"), "🦺", "84.1%", "안전모 탐지 mAP50 (YOLO11)", "AI 파트 직접 구현 · 3인 팀 조장",
@@ -292,6 +324,10 @@ save("card-pose", card(
     ["직접 촬영한 17개 동작 Keypoint 데이터로", "사람 단위 교차검증 동작 분류 모델 학습"],
     ["YOLO11-Pose", "scikit-learn", "pandas", "uv"],
     "90.6%", "사람 교차검증 정확도", "17개 동작 · 5명 데이터"))
+save("team-vibesec", slim(
+    ("#7c3aed", "#4c1d95"), "🛡️", "TEAM PROJECT · HS PROJECT SEMESTER 2026-2", "VibeSec", "3인 팀원",
+    ["AI로 만든 코드의 보안 취약점을 정적 분석 + Claude로", "판정하고 고친 코드까지 추천하는 웹 서비스 · 배포 운영 중"],
+    [("18", "취약점 유형"), ("29", "REST API"), ("543", "테스트")], "▶ vibesec.online"))
 save("skills", stack)
 save("timeline", timeline)
 print("done:", len(list(OUT.glob("*.svg"))), "files")

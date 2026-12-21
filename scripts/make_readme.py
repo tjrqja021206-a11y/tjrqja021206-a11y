@@ -4,6 +4,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GH = "https://github.com/tjrqja021206-a11y"
 LINK = {
+    "figma": "https://www.figma.com/design/l6y6xXDBbAqLZx05B7PQYF",
     "kimchi": "https://github.com/ariuck/group_3",
     "safety": "https://github.com/Geontaek-O/IndustrialSafetySystem",
     "action": f"{GH}/ai_dash",
@@ -26,7 +27,7 @@ ROWS = [
      "평균 모델 × 네 방향 뒤집기 → WBF로 합친 조합 검출기 <code>ens_v8</code> · 운영 DB 구현과 PostgreSQL 전환 · "
      "Lakehouse · Data Mart 관리자 대시보드 · 라벨링 도구 Zoom/Pan/Undo",
      "작은 갈변 반점을 거의 못 찾음 → 갈변 전담 모델 결합 · 추론 중 DB 잠금 · 이벤트 루프 막힘 → 서빙 흐름 수정 · "
-     "날짜 필터 느림 → DB 범위 조건"),
+     "날짜 필터 느림 → DB 범위 조건 · 🎨 <a href=\"" + LINK["figma"] + "\">팀 Figma</a>"),
     ("🎬", "Vision Action Platform", "action", "정확도 88.2% · 테스트 27개",
      "Django · DRF API → Celery · Redis 대기열 → FastAPI 추론 → PostgreSQL · 관리자 대시보드",
      "저FPS 웹캠 오답 → 학습 FPS로 시간 보간 · 회전 영상 → 카메라별 회전 + 미리보기"),
@@ -62,7 +63,11 @@ md = f"""<!-- GitHub Profile README · 이미지: scripts/make_cards.py · 이 �
 {pic("card-foreign", "조각김치 이물 검출 서비스 (팀) · 조합 검출기 ens_v8로 갈변 사진 검출 4/48 → 45/48", "49%", LINK["kimchi"])} {pic("card-action", "Vision Action Platform · 백엔드 · 처음 보는 사람 정확도 88.2%", "49%", LINK["action"])}
 {pic("card-bean", "콩잎 병해 분류 서비스 · Test 정확도 96.9%", "49%", LINK["bean"])} {pic("card-pose", "포즈 기반 동작 분류 · 사람 교차검증 정확도 90.6%", "49%", LINK["pose"])}
 
-<sub>카드를 누르면 저장소로 이동합니다 · 🔥 그 밖에: SEMI 해커톤 <b>FIRE-EVAC AI</b> (YOLO 화재 감지 + Dijkstra 대피 경로를 WebSocket으로 실시간 안내)</sub>
+<sub>카드를 누르면 저장소로 이동합니다 · 🎨 <a href="{LINK['figma']}"><b>김치 이물 검출 팀 Figma</b></a> (3조 김치워리어 화면 설계) · 🔥 그 밖에: SEMI 해커톤 <b>FIRE-EVAC AI</b> (YOLO 화재 감지 + Dijkstra 대피 경로를 WebSocket으로 실시간 안내)</sub>
+
+### 🤝 Team Project
+
+{pic("team-vibesec", "팀 프로젝트 VibeSec (HS프로젝트학기제, 3인 팀원): AI 보조 코딩 코드의 보안 취약점을 정적 분석과 Claude로 판정하고 수정 코드를 추천하는 웹 서비스. 취약점 18종 · REST API 29개 · 테스트 543개 · vibesec.online 운영", "100%", "https://vibesec.online")}
 
 ### 🔍 프로젝트에서 내가 한 일
 
