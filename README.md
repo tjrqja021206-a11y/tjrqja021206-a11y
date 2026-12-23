@@ -43,10 +43,10 @@
 
 | 프로젝트 | 맡은 일 | 결과 |
 |---|---|---|
-| [산업안전 모니터링](https://github.com/Geontaek-O/IndustrialSafetySystem)<br/><sub>2026.01 \~ 06, 3인 팀 조장</sub> | 안전모 사진 라벨링과 YOLO11 학습, 쓰러짐·떨어짐 판정, 얼굴 등록과 실시간 식별 | 안전모 탐지 mAP50 **0.84**<br/>학술대회 **우수상** |
-| [조각김치 이물 검출](https://github.com/ariuck/group_3)<br/><sub>2026.10 \~ 12, 6인 팀</sub> | 이물 합성과 모델 결합 실험, 운영 DB와 데이터 마트, 부하 시험, 쿠버네티스 배포 | 팀 최종 모델의 이물 5종 mAP50-95 82.4% → **87.3%**<br/><sub>처음 보는 사진 81장. 갈변은 5.6%로 아직 찾지 못합니다.</sub> |
-| [17개 동작 인식](https://github.com/tjrqja021206-a11y/ai_dash)<br/><sub>2026.11, 팀</sub> | 관절 특징 설계와 모델 학습, Django API와 DB, Celery 비동기 처리 | 처음 보는 사람 **90.6%**<br/>영상 한 건 처리 9.0초 → **4.3초** |
-| [콩잎 병해 분류](https://github.com/tjrqja021206-a11y/bean-leaf-resnet18-fastapi)<br/><sub>2026.11, 개인</sub> | 모델 4개 비교, 동기·비동기 API, Redis 캐시, 성능 측정 | Test 정확도 71.9% → **96.9%**<br/>응답 22.6 ms → 캐시 **2.2 ms** |
+| [산업안전&nbsp;모니터링](https://github.com/Geontaek-O/IndustrialSafetySystem)<br/><sub>2026.01&nbsp;\~&nbsp;06,&nbsp;3인&nbsp;팀&nbsp;조장</sub> | 안전모 사진 라벨링과 YOLO11 학습, 쓰러짐·떨어짐 판정, 얼굴 등록과 실시간 식별 | 안전모 탐지 mAP50 **0.84**<br/>학술대회 **우수상** |
+| [조각김치&nbsp;이물&nbsp;검출](https://github.com/ariuck/group_3)<br/><sub>2026.10&nbsp;\~&nbsp;12,&nbsp;6인&nbsp;팀</sub> | 이물 합성과 모델 결합 실험, 운영 DB와 데이터 마트, 부하 시험, 쿠버네티스 배포 | 팀 최종 모델의 이물 5종 mAP50-95 82.4% → **87.3%**<br/><sub>처음 보는 사진 81장. 갈변은 5.6%로 아직 찾지 못합니다.</sub> |
+| [17개&nbsp;동작&nbsp;인식](https://github.com/tjrqja021206-a11y/ai_dash)<br/><sub>2026.11, 팀</sub> | 관절 특징 설계와 모델 학습, Django API와 DB, Celery 비동기 처리 | 처음 보는 사람 **90.6%**<br/>영상 한 건 처리 9.0초 → **4.3초** |
+| [콩잎&nbsp;병해&nbsp;분류](https://github.com/tjrqja021206-a11y/bean-leaf-resnet18-fastapi)<br/><sub>2026.11, 개인</sub> | 모델 4개 비교, 동기·비동기 API, Redis 캐시, 성능 측정 | Test 정확도 71.9% → **96.9%**<br/>응답 22.6 ms → 캐시 **2.2 ms** |
 
 ## 사용 기술
 
