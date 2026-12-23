@@ -8,6 +8,8 @@
 
 <sub>협성대학교 컴퓨터공학과 · 2027.02 졸업 예정 &nbsp;|&nbsp; KH정보교육원 비솔 AI 캠퍼스</sub>
 
+<a href="mailto:tjrqja1206@naver.com">tjrqja1206@naver.com</a>
+
 </div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/n-summary-dark.svg"/><img src="assets/n-summary-light.svg" width="100%" alt="프로젝트 7개 (팀 6 · 개인 1) · 학회 수상 1회 · 안전모 탐지 mAP50 0.84 · 2027.02 졸업 예정"/></picture>
