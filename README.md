@@ -36,9 +36,65 @@
 
 <br/>
 
+## Problem Solving
+
+제목을 누르면 과정과 근거 문서가 펼쳐집니다.
+
+<details>
+<summary><b>서버를 늘려도 느리던 검사, 막힌 곳을 찾아 완료 시간 22% 단축</b> <sub>조각김치</sub></summary>
+<br/>
+
+김치 사진이 초당 3장씩 들어오자 대기열이 129건까지 쌓였습니다. 작업 프로세스(Worker)를 4개에서 8개로 늘려도 처리량은 초당 2.26건에서 2.24건으로 그대로였고, 기다리는 자리만 대기열에서 AI 서버 앞으로 옮겨 갔습니다. 쿠버네티스에서 AI 서버를 2개로 늘리자 같은 요청의 평균 완료 시간이 15.6초에서 12.1초로 줄었습니다. 초당 3장은 아직 감당하지 못해, 다음 후보는 GPU 추론입니다.
+
+[부하 시험 기록](https://github.com/ariuck/group_3/blob/main/docs/10_시스템모니터링및최적화보고서.md) | [쿠버네티스 실험 기록](https://github.com/ariuck/group_3/blob/main/docs/12_서비스배포및운영보고서.md)
+
+</details>
+
+<details>
+<summary><b>분석 중에 서버가 꺼져도 이어지는 작업</b> <sub>동작 인식</sub></summary>
+<br/>
+
+동작 인식 서비스에서 분석 도중 처리 서버를 강제로 끄자, 작업이 '처리 중'에 멈춘 채 삭제도 되지 않았습니다. 처리하는 동안 10초마다 생존 신호를 남기고, 1분 넘게 끊긴 작업은 다시 대기열에 넣도록 바꿨습니다. 늦게 돌아온 서버가 새 결과를 덮어쓰지 못하도록 시도 번호도 확인합니다. 서비스 전체를 띄워 놓고 강제로 끄는 시험을 코드를 올릴 때마다 자동으로 실행합니다.
+
+[다른 방법과 비교한 설계 기록](https://github.com/tjrqja021206-a11y/ai_dash/blob/main/docs/설계기록.md)
+
+</details>
+
+<details>
+<summary><b>웹캠에서만 틀리던 모델, 정확도 80.0%에서 87.8%로</b> <sub>동작 인식</sub></summary>
+<br/>
+
+웹캠에서는 밀치기를 샷건으로 판단했습니다. 학습 영상은 초당 60장인데 웹캠은 15장이라, 같은 동작이 네 배 빠르게 계산되고 있었습니다. 좌표를 학습 때와 같은 간격으로 맞추고, 새로 촬영하는 대신 기존 영상 255개를 웹캠 조건으로 변형해 다시 학습했습니다. 학습에 없던 사람으로만 시험한 결과입니다.
+
+[원인을 찾은 과정](https://github.com/tjrqja021206-a11y/ai_dash#문제-해결)
+
+</details>
+
+<details>
+<summary><b>다른 작업자의 이름이 붙던 얼굴 인식, 8초 동안 확인하고 결정</b> <sub>산업안전</sub></summary>
+<br/>
+
+한 장면의 점수만 믿은 것이 원인이었습니다. 사람마다 다른 기준값을 쓰고, 2위 후보와의 점수 차이를 함께 보고, 8초 동안의 결과를 투표로 모아 이름을 정하도록 바꿨습니다. 근거가 부족하면 이름 대신 미식별자로 남깁니다. 1, 5, 10 m 거리 시험에서 이름을 30번 중 30번 맞게 표시했습니다(실내, 등록자 1명).
+
+[문제 해결 기록](https://github.com/Geontaek-O/IndustrialSafetySystem/blob/main/docs/13_트러블슈팅.md)
+
+</details>
+
+<details>
+<summary><b>비동기가 빠를 것이라는 예상, 재 보니 반대</b> <sub>콩잎 병해</sub></summary>
+<br/>
+
+콩잎 20장을 한꺼번에 보냈을 때 모두 끝나기까지 동기 방식은 285 ms, 비동기 방식은 744 ms가 걸렸습니다. 추론이 17 ms로 짧아서 작업을 넘기고 결과를 다시 확인하는 시간이 더 컸습니다. 비동기는 추론이 무겁거나 요청이 오래 몰릴 때 쓰는 것이 맞다고 결론 내렸습니다.
+
+[성능 비교 보고서](https://github.com/tjrqja021206-a11y/bean-leaf-resnet18-fastapi/blob/main/reports/06_성능비교_보고서.md)
+
+</details>
+
+<br/>
+
 ## Tech Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/n-stack-dark.svg"/><img src="assets/n-stack-light.svg" width="100%" alt="Language: Python, Java, C, SQL / AI · Vision: PyTorch, YOLO11, YOLO-Pose, InsightFace, OpenCV, scikit-learn, Roboflow / Backend: FastAPI, Django, DRF, Celery, WebSocket, REST API / Frontend: HTML, CSS, JavaScript, Chart.js, Figma / Data · Infra: PostgreSQL, SQLite, Redis, Pandas, Docker, Kubernetes, Grafana, Linux / App · IoT: Android, CameraX, Raspberry Pi Pico W, BLE, Git"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/n-stack-dark.svg"/><img src="assets/n-stack-light.svg" width="100%" alt="Language: Python, Java, C, SQL / AI · Vision: PyTorch, YOLO11, YOLO-Pose, InsightFace, OpenCV, scikit-learn, Roboflow / Backend: FastAPI, Django, DRF, Celery, WebSocket, REST API / Frontend: HTML, CSS, JavaScript, Chart.js, Figma / Data · Infra: PostgreSQL, MySQL, SQLite, Redis, Pandas, Docker, Kubernetes, Prometheus, Grafana, Linux / App · IoT: Android, CameraX, Raspberry Pi Pico W, BLE, Git, GitHub Actions"/></picture>
 
 <br/>
 
