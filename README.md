@@ -9,6 +9,7 @@
 <a href="https://github.com/Geontaek-O/IndustrialSafetySystem"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/p-safety-dark.svg"/><source media="(max-width: 767px)" srcset="assets/p-safety-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="assets/p-safety-wide-dark.svg"/><img src="assets/p-safety-wide-light.svg" width="556" alt="산업안전 모니터링 · 졸업작품 조장 · 안전모 탐지 mAP50 0.84 · 학술대회 우수상"/></picture></a>
 <a href="https://github.com/ariuck/group_3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-kimchi-dark.svg"/><img src="assets/p-kimchi-light.svg" width="276" alt="조각김치 이물 검출 · 팀 · 팀 최종 모델의 이물 5종 mAP50-95 82.4%에서 87.3%로 개선"/></picture></a>
 <a href="https://github.com/tjrqja021206-a11y/ai_dash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-action-dark.svg"/><img src="assets/p-action-light.svg" width="276" alt="17개 동작 인식 웹 서비스 · 개인 · 모델 학습과 백엔드 · 처음 보는 사람 정확도 90.6% · 웹캠 조건 80.0%에서 86.7%로 개선"/></picture></a>
+<a href="https://github.com/tjrqja021206-a11y/store-guard"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/p-guard-dark.svg"/><source media="(max-width: 767px)" srcset="assets/p-guard-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="assets/p-guard-wide-dark.svg"/><img src="assets/p-guard-wide-light.svg" width="556" alt="무인상점 이상행동 실시간 감지 · 개인 · 연기한 영상 시험에서 쓰러짐 84%, 폭력·파손 86%를 알아챔 · 잘못 울림 11%"/></picture></a>
 <a href="https://github.com/tjrqja021206-a11y/bean-leaf-resnet18-fastapi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-bean-dark.svg"/><img src="assets/p-bean-light.svg" width="276" alt="콩잎 병해 분류 서비스 · 개인 · Test 정확도 96.9%"/></picture></a>
 <a href="https://vibesec.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-vibesec-dark.svg"/><img src="assets/p-vibesec-light.svg" width="276" alt="VibeSec · 팀원 · AI 코드 보안 점검 웹 서비스 · 자동 테스트 543개"/></picture></a>
 
@@ -16,7 +17,7 @@
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/n-summary-dark.svg"/><img src="assets/n-summary-light.svg" width="100%" alt="프로젝트 6개 (팀 4 · 개인 2) · 학회 수상 1회 · 안전모 탐지 mAP50 0.84 · 2027.02 졸업 예정"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/n-summary-dark.svg"/><img src="assets/n-summary-light.svg" width="100%" alt="프로젝트 7개 (팀 4 · 개인 3) · 학회 수상 1회 · 안전모 탐지 mAP50 0.84 · 2027.02 졸업 예정"/></picture>
 
 <br/>
 
